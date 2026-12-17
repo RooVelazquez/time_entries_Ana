@@ -303,6 +303,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgu70c,90118269441,City Beautiful Signs and Graphics
 1gaaamgu702,90118269441,City Beautiful Signs and Graphics
 1gaaamgu6zr,90118269441,City Beautiful Signs and Graphics
+1gaaamgwc3j,90119266955,Windy City Signs and Graphics
+1gaaamgwc3k,90119266955,Windy City Signs and Graphics
 1gaaamgw5nx,90119219802,Amazing Signs
 1gaaamgvxq6,90119219802,Amazing Signs
 1gaaamgvxq8,90119219802,Amazing Signs
@@ -401,8 +403,8 @@ task_id,tasks_project_id,tasks_project_name
 868mtrp4f,90119268251,All American Signs and Graphics
 868mtrp4e,90119268251,All American Signs and Graphics
 868mtrp4d,90119268251,All American Signs and Graphics
-868mtrp4c,90119268251,All American Signs and Graphics
-868mtrp4b,90119268251,All American Signs and Graphics
+1gaaamgwcgn,90119271564,SpeedPro - Lake County
+1gaaamgwcgp,90119271564,SpeedPro - Lake County
 1gaaamgwaz6,90119271392,Graphicworks Sign Company
 1gaaamgwaz4,90119271392,Graphicworks Sign Company
 1gaaamgwayw,90119271392,Graphicworks Sign Company
@@ -501,8 +503,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgvn38,90119275398,Equinox Custom Signs
 1gaaamgvn0r,90119271392,Graphicworks Sign Company
 1gaaamgvkwu,90119271392,Graphicworks Sign Company
-1gaaamgvkwt,90119271392,Graphicworks Sign Company
-1gaaamgvkwk,90119280702,Measure Marketing
+1gaaamgwcgb,1700200000001125,SpeedPro - Sarasota
+1gaaamgwc3m,90119266955,Windy City Signs and Graphics
 1gaaamgwaw4,1700200000001125,SpeedPro - Sarasota
 1gaaamgvfpz,90119267354,Envision Orlando
 1gaaamgvfgr,1700200000000826,SpeedPro - Eden Prairie
@@ -601,8 +603,7 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamguh3e,90119267138,"Pacesetter Signs & Graphics, Inc"
 1gaaamguh38,90119267138,"Pacesetter Signs & Graphics, Inc"
 1gaaamguh35,90119267138,"Pacesetter Signs & Graphics, Inc"
-1gaaamguh33,90119267138,"Pacesetter Signs & Graphics, Inc"
-1gaaamguh2x,90119267138,"Pacesetter Signs & Graphics, Inc"
+1gaaamgwezb,90119217961,Southlake Signs Tampa
 1gaaamgwbaq,90119217843,Louisville Custom Signs
 1gaaamgw5nt,90119219802,Amazing Signs
 1gaaamgvyd6,90119219805,Fresh Coast Signs | Muskegon Signs
@@ -702,7 +703,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgum7f,90119267557,Saltwater Signworks
 1gaaamgum62,90119271642,Redheaded Sign Company
 1gaaamgum5h,90119271642,Redheaded Sign Company
-1gaaamgum56,90119271642,Redheaded Sign Company
+1gaaamgwgcd,90118269441,City Beautiful Signs and Graphics
+1gaaamgwcgq,90119271564,SpeedPro - Lake County
 1gaaamgwaz5,90119271392,Graphicworks Sign Company
 1gaaamgwayv,90119271392,Graphicworks Sign Company
 1gaaamgwaw9,90119266969,First Impression Signs
@@ -801,8 +803,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgutc7,90119267033,Touchstone Signs and Graphics
 1gaaamgutc0,90119267033,Touchstone Signs and Graphics
 1gaaamgutby,90119267033,Touchstone Signs and Graphics
-1gaaamgutbr,90119267033,Touchstone Signs and Graphics
-1gaaamgutbn,90119267033,Touchstone Signs and Graphics
 1gaaamgw5uj,90116468367,hidden
 1gaaamgvxqa,90116468367,hidden
 1gaaamgvxpb,90116468367,hidden
@@ -1004,6 +1004,11 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgtddz,90119217696,Captivating Signs
 1gaaamgtddm,90119275395,Brevard Sign Solutions
 1gaaamgtddf,90119275395,Brevard Sign Solutions
+1gaaamgweze,90119217961,Southlake Signs Tampa
+1gaaamgwekv,90119217843,Louisville Custom Signs
+1gaaamgwekw,90119217843,Louisville Custom Signs
+1gaaamgweku,90119217843,Louisville Custom Signs
+1gaaamgwe90,90118265649,99signs
 1gaaamgwbar,90119217843,Louisville Custom Signs
 1gaaamgw6tx,90118265653,Artisan Signworks
 1gaaamgw6ty,90118265653,Artisan Signworks
@@ -1099,11 +1104,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgudmu,90119275395,Brevard Sign Solutions
 1gaaamgudmt,90119275395,Brevard Sign Solutions
 1gaaamgudmr,90119275395,Brevard Sign Solutions
-1gaaamgud8y,90119217966,Victory Sign Company
-1gaaamgud8z,90119217966,Victory Sign Company
-1gaaamgud8x,90119217966,Victory Sign Company
-1gaaamgu715,90118265655,Clarity Signworks
-1gaaamgu70q,90118265655,Clarity Signworks
 1gaaamgwbv2,90119219805,Fresh Coast Signs | Muskegon Signs
 1gaaamgvyrn,1700200000000464,SpeedPro - Chattanooga
 1gaaamgvyrm,1700200000000464,SpeedPro - Chattanooga
@@ -1485,6 +1485,7 @@ task_id,tasks_project_id,tasks_project_name
 868hhbcdk,90117116243,hidden
 868hhbbfp,90117116243,hidden
 868hhbag5,90117116243,hidden
+1gaaamgwccy,90119217843,Louisville Custom Signs
 1gaaamgwbj5,90119271642,Redheaded Sign Company
 1gaaamgwbh1,90119268251,All American Signs and Graphics
 1gaaamgwbh0,90119268251,All American Signs and Graphics
@@ -1584,10 +1585,16 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgvxtr,90119268134,Elite Custom Signs
 1gaaamgvxtq,90119268134,Elite Custom Signs
 1gaaamgvxtp,90119268134,Elite Custom Signs
-1gaaamgvxtn,90119268134,Elite Custom Signs
+1gaaamgwezf,90119217961,Southlake Signs Tampa
+1gaaamgwezd,90119217961,Southlake Signs Tampa
+1gaaamgwez8,90119217961,Southlake Signs Tampa
+1gaaamgwe8z,90118265649,99signs
+1gaaamgwe8w,90118265649,99signs
+1gaaamgwe8u,90118265649,99signs
 1gaaamgw5ny,90119219802,Amazing Signs
 1gaaamgw5nu,90119219802,Amazing Signs
 1gaaamgw5nq,90119219802,Amazing Signs
+1gaaamgw5np,90119219802,Amazing Signs
 1gaaamgvxxw,90119219802,Amazing Signs
 1gaaamgvxxv,90119219802,Amazing Signs
 1gaaamgvxxm,90119219802,Amazing Signs
@@ -1678,20 +1685,15 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgup5a,90119275395,Brevard Sign Solutions
 1gaaamgup5b,90119217966,Victory Sign Company
 1gaaamgup5f,90119217874,Vital Sign Solutions
-1gaaamgup53,90119217696,Captivating Signs
-1gaaamgup5m,90118265654,Baltimore Signs
-1gaaamgup4u,90118265610,3Sixty Sign Solutions
-1gaaamgup51,90118265655,Clarity Signworks
-1gaaamgup4q,90119217949,Paragon Signs and Graphics
-1gaaamgup4t,90118265649,99signs
-1gaaamgup4k,90119219802,Amazing Signs
+1gaaamgwgcc,90118269441,City Beautiful Signs and Graphics
+1gaaamgwgcb,90118269441,City Beautiful Signs and Graphics
+1gaaamgwc3h,90119266955,Windy City Signs and Graphics
 1gaaamgw50q,1700200000000826,SpeedPro - Eden Prairie
 1gaaamgw50n,1700200000000826,SpeedPro - Eden Prairie
 1gaaamgvn4r,90119268449,Horizon Sign Solutions
 1gaaamgvn4u,90119268449,Horizon Sign Solutions
 1gaaamgvn49,90119268449,Horizon Sign Solutions
 1gaaamgvn48,90119268449,Horizon Sign Solutions
-1gaaamgvn46,90119268449,Horizon Sign Solutions
 1gaaamgvn25,90119268449,Horizon Sign Solutions
 1gaaamgvn24,90119268449,Horizon Sign Solutions
 1gaaamgvn1h,90119268449,Horizon Sign Solutions
@@ -1783,8 +1785,7 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgugrf,90118594914,"LGL Sign Company, LLC"
 1gaaamgugr4,90118594914,"LGL Sign Company, LLC"
 1gaaamgugqt,90118594914,"LGL Sign Company, LLC"
-1gaaamgugg7,90119271373,InceptionPoint Signworks
-1gaaamgugfw,90119271373,InceptionPoint Signworks
+1gaaamgwekx,90119217843,Louisville Custom Signs
 1gaaamgwbam,90119217843,Louisville Custom Signs
 1gaaamgw6tz,90118265653,Artisan Signworks
 1gaaamgw51u,90118277500,SKY Custom Signs
@@ -1884,8 +1885,7 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgukyp,90119267798,Pure Image Signs and Graphics
 1gaaamgukym,90119267798,Pure Image Signs and Graphics
 1gaaamgukye,90119267798,Pure Image Signs and Graphics
-1gaaamgukxr,90119267798,Pure Image Signs and Graphics
-1gaaamgw5tj,90118265610,3Sixty Sign Solutions
+1gaaamgw5tj,90118265655,Clarity Signworks
 1gaaamgvqc3,90119280796,Tadera
 1gaaamgvq5d,90119220732,Momentm - Tripspark
 1gaaamgvffj,90119266925,Sign Source Solution
@@ -1985,6 +1985,12 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgv4uh,90119267354,Envision Orlando
 1gaaamgv4ug,90119267354,Envision Orlando
 1gaaamgv4uf,90119268134,Elite Custom Signs
+1gaaamgwe1b,90119271392,Graphicworks Sign Company
+1gaaamgwe1a,90119271392,Graphicworks Sign Company
+1gaaamgwe18,90119271392,Graphicworks Sign Company
+1gaaamgwe17,90119271392,Graphicworks Sign Company
+1gaaamgwe19,90119271392,Graphicworks Sign Company
+1gaaamgwe16,90119271392,Graphicworks Sign Company
 1gaaamgvqca,90119267033,Touchstone Signs and Graphics
 1gaaamgvq7p,90119266969,First Impression Signs
 1gaaamgvq7m,90119266969,First Impression Signs
@@ -2079,12 +2085,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgumxn,90119271452,SpeedPro - Fort Worth
 1gaaamgumxm,90119271452,SpeedPro - Fort Worth
 1gaaamgumxh,90119271452,SpeedPro - Fort Worth
-1gaaamgumx9,90118642333,SpeedPro - Dallas
-1gaaamgumx8,90118642333,SpeedPro - Dallas
-1gaaamgumx5,90118642333,SpeedPro - Dallas
-1gaaamgumwx,90118642333,SpeedPro - Dallas
-1gaaamgumww,90118642333,SpeedPro - Dallas
-1gaaamgumwt,90118642333,SpeedPro - Dallas
 868khhkvk,90116199068,hidden
 868kgemtb,90116199068,hidden
 868kekt3c,90116199068,hidden
@@ -2249,6 +2249,13 @@ task_id,tasks_project_id,tasks_project_name
 868mqn2vc,90119275395,Brevard Sign Solutions
 868mq4511,90118213938,hidden
 868mpq3u1,90119219810,QC Signs
+1gaaamgweza,90119217961,Southlake Signs Tampa
+1gaaamgwez9,90119217961,Southlake Signs Tampa
+1gaaamgwe8x,90118265649,99signs
+1gaaamgwe8y,90118265649,99signs
+1gaaamgwd9t,90119217949,Paragon Signs and Graphics
+1gaaamgwcc6,90119217961,Southlake Signs Tampa
+1gaaamgwc56,90119217966,Victory Sign Company
 1gaaamgwbtj,90119217961,Southlake Signs Tampa
 1gaaamgwbr6,90118265649,99signs
 1gaaamgvqb5,90118265653,Artisan Signworks
@@ -2342,13 +2349,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgugwm,90118281177,Madison Sign Studios
 1gaaamgugwh,90118281177,Madison Sign Studios
 1gaaamgugq8,90119217818,Langstaff & Sloan Inc.
-1gaaamgugq7,90119217818,Langstaff & Sloan Inc.
-1gaaamgugq4,90119217818,Langstaff & Sloan Inc.
-1gaaamgugpc,90119217818,Langstaff & Sloan Inc.
-1gaaamgugpb,90119217818,Langstaff & Sloan Inc.
-1gaaamgugp8,90119217818,Langstaff & Sloan Inc.
-1gaaamgugnz,90118277516,Kingdom Signs and Graphics
-1gaaamgugny,90118277516,Kingdom Signs and Graphics
+1gaaamgwfct,90119217823,Majestic Sign Studio
+1gaaamgwfck,90119217823,Majestic Sign Studio
 1gaaamgwbjc,90119271642,Redheaded Sign Company
 1gaaamgwb6c,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb62,1700200000001852,SpeedPro - South Jersey
@@ -2446,8 +2448,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgutvk,1700200000000464,SpeedPro - Chattanooga
 1gaaamgutvh,1700200000000464,SpeedPro - Chattanooga
 1gaaamgutva,1700200000000464,SpeedPro - Chattanooga
-1gaaamgutpd,90119217773,VizComm Signage Group
-1gaaamgutpb,90119217773,VizComm Signage Group
 1gaaamgwbcy,90119280702,Measure Marketing
 1gaaamgwayk,90118265614,Caliber Signs & Imaging
 1gaaamgw6k9,90119329136,Trapeze MoD
@@ -2644,6 +2644,9 @@ task_id,tasks_project_id,tasks_project_name
 868mgb55c,90119271373,InceptionPoint Signworks
 868mgb556,90119271373,InceptionPoint Signworks
 868mgb555,90119271373,InceptionPoint Signworks
+1gaaamgwezc,90119217961,Southlake Signs Tampa
+1gaaamgwe8t,90118265649,99signs
+1gaaamgwe8v,90118265649,99signs
 1gaaamgwb5x,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb5a,1700200000001852,SpeedPro - South Jersey
 1gaaamgwau9,90119217688,Blue Orbit Sign Studio
@@ -2739,9 +2742,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgugza,90119217823,Majestic Sign Studio
 1gaaamgugxz,90119217823,Majestic Sign Studio
 1gaaamgugxd,90118281177,Madison Sign Studios
-1gaaamgugwj,90118281177,Madison Sign Studios
-1gaaamgugw8,90119217843,Louisville Custom Signs
-1gaaamgugvy,90119217843,Louisville Custom Signs
 1gaaamgwbau,90119217843,Louisville Custom Signs
 1gaaamgwb6d,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb6a,1700200000001852,SpeedPro - South Jersey
@@ -2937,7 +2937,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgum4q,90119217970,Red Robin Masonry
 1gaaamgum3k,90119217970,Red Robin Masonry
 1gaaamgum38,90119217970,Red Robin Masonry
-1gaaamgum2q,90119268068,Quad City
 1gaaamgwar3,90118594182,ImageTEK Signs and Graphics LLC
 1gaaamgvyrk,1700200000000464,SpeedPro - Chattanooga
 1gaaamgvy0h,90119219805,Fresh Coast Signs | Muskegon Signs
@@ -3037,6 +3036,7 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgu8f6,90119267008,Gold Media
 1gaaamgu8df,90119266955,Windy City Signs and Graphics
 1gaaamgu871,90118265614,Caliber Signs & Imaging
+1gaaamgwgbr,90119217974,SpeedPro - Chicago Loop
 1gaaamgwb65,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb63,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb5z,1700200000001852,SpeedPro - South Jersey
@@ -3136,7 +3136,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgv962,90119217977,SpeedPro - North Indianapolis
 1gaaamgv961,90119217977,SpeedPro - North Indianapolis
 1gaaamgv960,90119217977,SpeedPro - North Indianapolis
-1gaaamgv95z,90119217977,SpeedPro - North Indianapolis
 1gaaamgvmmp,90116468367,hidden
 1gaaamgt7kz,90116468367,hidden
 1gaaamgr992,90116468367,hidden
@@ -3296,6 +3295,7 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgvmnp,90119217749,Signs Unlimited
 1gaaamgvmnq,90119217749,Signs Unlimited
 1gaaamgvmnn,90119217749,Signs Unlimited
+1gaaamgwf2n,90116199068,hidden
 1gaaamgwb3m,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb3c,1700200000001852,SpeedPro - South Jersey
 1gaaamgwb3b,1700200000001852,SpeedPro - South Jersey
@@ -3384,6 +3384,30 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgrt1x,1700200000000742,SpeedPro - SF Peninsula
 1gaaamgrt1t,1700200000000742,SpeedPro - SF Peninsula
 1gaaamgr9c0,1700200000000464,SpeedPro - Chattanooga
+1gaaamgwcb8,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx9,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx8,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx7,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx6,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx4,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx5,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx3,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx2,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx1,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbx0,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwz,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbww,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwy,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwv,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwx,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwu,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwr,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwt,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwm,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwq,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwn,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwp,1700200000001125,SpeedPro - Sarasota
+1gaaamgwbwk,1700200000001125,SpeedPro - Sarasota
 1gaaamgwbcx,90119271384,SpeedPro - Fort Worth West
 1gaaamgwbcw,90119271384,SpeedPro - Fort Worth West
 1gaaamgwbcv,90119271384,SpeedPro - Fort Worth West
@@ -3460,30 +3484,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgv9jb,90119268251,All American Signs and Graphics
 1gaaamgv9j9,90119268251,All American Signs and Graphics
 1gaaamgv9j8,90119268251,All American Signs and Graphics
-1gaaamgv9j7,90119268251,All American Signs and Graphics
-1gaaamgv9j6,90119268251,All American Signs and Graphics
-1gaaamgv9j5,90119268251,All American Signs and Graphics
-1gaaamgv9j4,90119268251,All American Signs and Graphics
-1gaaamgv9j2,90119268251,All American Signs and Graphics
-1gaaamgv9j3,90119268251,All American Signs and Graphics
-1gaaamgv9j0,90119268251,All American Signs and Graphics
-1gaaamgv9hy,90119268251,All American Signs and Graphics
-1gaaamgv9hz,90119268251,All American Signs and Graphics
-1gaaamgv9hx,90119268251,All American Signs and Graphics
-1gaaamgv9j1,90119268251,All American Signs and Graphics
-1gaaamgv9hw,90119268251,All American Signs and Graphics
-1gaaamgv9hu,90119268251,All American Signs and Graphics
-1gaaamgv9hv,90119268251,All American Signs and Graphics
-1gaaamgv9hr,90119268251,All American Signs and Graphics
-1gaaamgv9ht,90119268251,All American Signs and Graphics
-1gaaamgv9hq,90119268251,All American Signs and Graphics
-1gaaamgv9hp,90119268251,All American Signs and Graphics
-1gaaamgv9hn,90119268251,All American Signs and Graphics
-1gaaamgv58n,90119219802,Amazing Signs
-1gaaamgv58p,90119219802,Amazing Signs
-1gaaamgv58m,90119219802,Amazing Signs
-1gaaamgv58j,90119219802,Amazing Signs
-1gaaamgv58k,90119219802,Amazing Signs
 1gaaamgwayj,90118265614,Caliber Signs & Imaging
 1gaaamgwayh,90118265614,Caliber Signs & Imaging
 1gaaamgwayg,90118265614,Caliber Signs & Imaging
@@ -3778,6 +3778,9 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgujjv,90118594182,ImageTEK Signs and Graphics LLC
 1gaaamgujju,90118594182,ImageTEK Signs and Graphics LLC
 1gaaamgujjw,90118594182,ImageTEK Signs and Graphics LLC
+1gaaamgwfch,90119217823,Majestic Sign Studio
+1gaaamgwf2r,90119329136,Trapeze MoD
+1gaaamgwcfm,90119329136,Trapeze MoD
 1gaaamgvzqx,90119329136,Trapeze MoD
 1gaaamgvqc0,90119280796,Tadera
 1gaaamgvq5c,90119220732,Momentm - Tripspark
@@ -3875,9 +3878,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgugy0,90119217823,Majestic Sign Studio
 1gaaamgugxx,90119217823,Majestic Sign Studio
 1gaaamgu72h,90119280995,Daylite
-1gaaamgu72g,90119280995,Daylite
-1gaaamgu72f,90119280995,Daylite
-1gaaamgu72d,90119280995,Daylite
+1gaaamgwed7,90119272454,GSO Signs (Greensboro)
+1gaaamgwbzc,90119219805,Fresh Coast Signs | Muskegon Signs
 1gaaamgw7fp,90118265614,Caliber Signs & Imaging
 1gaaamgw51y,90118277500,SKY Custom Signs
 1gaaamgw51v,90118277500,SKY Custom Signs
@@ -3972,8 +3974,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgut6z,90118265614,Caliber Signs & Imaging
 1gaaamgun9m,90119266932,SSK Signs
 1gaaamgun9k,90119266932,SSK Signs
-1gaaamgun9g,90119266932,SSK Signs
-1gaaamgun96,90119266932,SSK Signs
 1gaaamgv6fn,90119217823,Majestic Sign Studio
 1gaaamgv06b,90119217788,Celco/Celcook
 1gaaamgugq0,90119329136,Trapeze MoD
@@ -4060,8 +4060,6 @@ task_id,tasks_project_id,tasks_project_name
 868j8k4yr,90116468367,hidden
 868j6grtw,90116199068,hidden
 868j5yzmy,90116199068,hidden
-868j5291r,90116468367,hidden
-868j22x2k,90116199068,hidden
 1gaaamgwau7,90119217688,Blue Orbit Sign Studio
 1gaaamgw50a,90119217969,SpeedPro - Orlando
 1gaaamgw4xy,90119217963,SpeedPro - Addison
@@ -4262,6 +4260,29 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgvgrx,90119217773,VizComm Signage Group
 1gaaamgvgrv,90119217773,VizComm Signage Group
 1gaaamgvgru,90119217773,VizComm Signage Group
+1gaaamgwc78,90119217688,Blue Orbit Sign Studio
+1gaaamgwc75,90119217688,Blue Orbit Sign Studio
+1gaaamgwc76,90119217688,Blue Orbit Sign Studio
+1gaaamgwc77,90119217688,Blue Orbit Sign Studio
+1gaaamgwc74,90119217688,Blue Orbit Sign Studio
+1gaaamgwc72,90119217688,Blue Orbit Sign Studio
+1gaaamgwc73,90119217688,Blue Orbit Sign Studio
+1gaaamgwc70,90119217688,Blue Orbit Sign Studio
+1gaaamgwc71,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6z,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6x,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6y,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6w,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6v,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6u,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6t,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6r,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6n,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6q,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6p,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6m,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6k,90119217688,Blue Orbit Sign Studio
+1gaaamgwc6j,90119217688,Blue Orbit Sign Studio
 1gaaamgwbj7,90119271642,Redheaded Sign Company
 1gaaamgwb78,90118265614,Caliber Signs & Imaging
 1gaaamgwb79,90118265614,Caliber Signs & Imaging
@@ -4339,29 +4360,6 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamgw588,90119217968,SpeedPro - Raleigh Clayton
 1gaaamgw586,90119217968,SpeedPro - Raleigh Clayton
 1gaaamgw585,90119217968,SpeedPro - Raleigh Clayton
-1gaaamgw584,90119217968,SpeedPro - Raleigh Clayton
-1gaaamgw583,90119217968,SpeedPro - Raleigh Clayton
-1gaaamgw582,90119217968,SpeedPro - Raleigh Clayton
-1gaaamgvym0,90118277500,SKY Custom Signs
-1gaaamgvym1,90118277500,SKY Custom Signs
-1gaaamgvym2,90118277500,SKY Custom Signs
-1gaaamgvykz,90118277500,SKY Custom Signs
-1gaaamgvyky,90118277500,SKY Custom Signs
-1gaaamgvykw,90118277500,SKY Custom Signs
-1gaaamgvykx,90118277500,SKY Custom Signs
-1gaaamgvyku,90118277500,SKY Custom Signs
-1gaaamgvykv,90118277500,SKY Custom Signs
-1gaaamgvykt,90118277500,SKY Custom Signs
-1gaaamgvykn,90118277500,SKY Custom Signs
-1gaaamgvykq,90118277500,SKY Custom Signs
-1gaaamgvykp,90118277500,SKY Custom Signs
-1gaaamgvykr,90118277500,SKY Custom Signs
-1gaaamgvykk,90118277500,SKY Custom Signs
-1gaaamgvykm,90118277500,SKY Custom Signs
-1gaaamgvykj,90118277500,SKY Custom Signs
-1gaaamgvykf,90118277500,SKY Custom Signs
-1gaaamgvykg,90118277500,SKY Custom Signs
-1gaaamgvykh,90118277500,SKY Custom Signs
 1gaaamgwbja,90119271642,Redheaded Sign Company
 1gaaamgwbat,90119217843,Louisville Custom Signs
 1gaaamgwb4w,1700200000001852,SpeedPro - South Jersey
@@ -4562,6 +4560,8 @@ task_id,tasks_project_id,tasks_project_name
 1gaaamguguq,90119217843,Louisville Custom Signs
 1gaaamgugup,90119217843,Louisville Custom Signs
 1gaaamguguk,90119217843,Louisville Custom Signs
+1gaaamgwfcm,90119217823,Majestic Sign Studio
+1gaaamgwfcj,90119217823,Majestic Sign Studio
 1gaaamgw529,90119280796,Tadera
 1gaaamgv6j9,90119217823,Majestic Sign Studio
 1gaaamgv6hd,90119217823,Majestic Sign Studio
@@ -4659,9 +4659,6 @@ task_id,tasks_project_id,tasks_project_name
 868mqkc0m,90119217823,Majestic Sign Studio
 868mqkbvu,90119217823,Majestic Sign Studio
 868mqk16k,90119217958,Super Custom Sign
-868mqk16h,90119217958,Super Custom Sign
-868mqk16e,90119217958,Super Custom Sign
-868mqk0zt,90119266932,SSK Signs
 1gaaamgv6kd,90119217823,Majestic Sign Studio
 1gaaamgv6k2,90119217823,Majestic Sign Studio
 1gaaamgv6k5,90119217823,Majestic Sign Studio
@@ -4683,6 +4680,7 @@ task_id,tasks_project_id,tasks_project_name
 868jejg9d,90116468367,hidden
 868jazekv,90116468367,hidden
 868j7c69w,90114783795,hidden
+868j5291r,90116468367,hidden
 868j3da7d,90114783795,hidden
 868hxvwf9,90119266969,First Impression Signs
 868hwhp37,90116468367,hidden
